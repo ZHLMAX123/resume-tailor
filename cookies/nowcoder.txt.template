@@ -1,0 +1,5 @@
+# 牛客网 Cookie
+# 获取方式：登录 nowcoder.com → F12 → Application → Cookies
+# 有效期：约30天
+
+NOWCODER_TOKEN=在此填入你的token

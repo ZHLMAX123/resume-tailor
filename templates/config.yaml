@@ -1,0 +1,29 @@
+# resume-tailor workspace 配置
+# 这个文件由初始化流程自动生成。后续可手动编辑。
+
+workspace_root: ""              # 此 workspace 的绝对路径（init 时填入）
+
+# 个人基本信息（用于打招呼语 + 文件命名）
+profile:
+  name: ""                      # 姓名（必填）
+  job_stage: ""                 # 求职阶段：campus（应届校招）/ intern（在校实习）/ social（社招）
+  education: ""                 # 教育背景一句话，如 "XX大学 计算机 2026届应届"
+  current_status: ""            # 当前状态描述，如 "实习期间在 XX 负责..."、"全职 XX 开发"
+
+# 输出文件命名模板（{name}/{company}/{role} 会被替换）
+output_filename_template: "{company}_{role}_{name}.docx"
+
+# 简历模板挑选偏好
+template_preferences:
+  prefer_latest_submitted: true  # 从 submitted/ 选最新版本作 base
+  match_by_role_type: true       # 按岗位类型匹配（AI产品→AI产品 等）
+
+# 平台 cookie 文件位置（相对 skill 目录）
+cookies_dir: "cookies/"
+
+# 拟人化采集规则
+scraping:
+  request_delay_min_seconds: 1
+  request_delay_max_seconds: 3
+  max_requests_per_run: 20
+  max_interview_posts_to_fetch: 5

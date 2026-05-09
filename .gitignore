@@ -1,0 +1,7 @@
+# 用户私有数据，不应提交
+workspace.txt
+cookies/*.txt
+!cookies/*.txt.template
+
+# macOS
+.DS_Store
